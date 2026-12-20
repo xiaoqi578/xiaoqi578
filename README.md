@@ -1,16 +1,13 @@
-## Hi there 👋
+### KeeTion — Single-Pair Ethernet & Edge Hardware
 
-<!--
-**xiaoqi578/xiaoqi578** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on deterministic industrial connectivity and modular edge hardware at [keetion.com](https://keetion.com).
 
-Here are some ideas to get you started:
+#### Featured Open-Source Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[OpenT1S](https://github.com/xiaoqi578/OpenT1S)** — 10BASE-T1S + PoDL + Wi-Fi Edge Node.
+  Switchless 10 Mbps multidrop Ethernet and 24–48V power over a single twisted pair, with local Offline Studio, 3-layer link diagnostics, and OTA hot-reloadable MicroPython.
+
+#### Contact
+
+- Website & docs: [keetion.com](https://keetion.com)
+- Email: [xiaoqi@keetion.com](mailto:xiaoqi@keetion.com)
